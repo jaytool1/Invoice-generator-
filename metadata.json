@@ -1,0 +1,6 @@
+{
+  "name": "Smart Invoice Generator",
+  "description": "Professional Invoice Generator with Admin Dashboard, customer & product management, custom PDF templates, and AI features powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
